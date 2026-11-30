@@ -55,6 +55,17 @@
         { "name": "Kain Chan",      "email": "kain.chan@juliusbaer.com" }
       ]
     },
+    "jb-hk": {
+      "displayName": "Julius Baer HK",
+      "to": [
+        { "name": "JBHK EAM Trades", "email": "eam.hk.trades@juliusbaer.com" }
+      ],
+      "ccBackup": [
+        { "name": "JBHK EAM Admin", "email": "eam.hk.admin@juliusbaer.com" },
+        { "name": "Ricky Cheung",   "email": "ricky.cheung@juliusbaer.com" },
+        { "name": "Kain Chan",      "email": "kain.chan@juliusbaer.com" }
+      ]
+    },
     "lgt-hk": {
       "displayName": "LGT HK",
       "to":       [{ "name": "Ada Lo",   "email": "ada.lo@lgt.com" }],
@@ -106,6 +117,7 @@
     "UOBKH-SG":  "uobkh-hksg",
     "Nomura-SG": "nomura-cheery",
     "JB-SG":     "jb-sg",
+    "JB-HK":     "jb-hk",
     "LGT-HK":    "lgt-hk",
     "LGT-SG":    "lgt-sg",
     "CAI-SG":    "cai-sg",
